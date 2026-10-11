@@ -4,10 +4,10 @@
 
 | Feature | Client-only on an ordinary server | MSMR on a compatible server |
 | --- | :---: | :---: |
-| Profiles, shortcut appearance, local movement filters | âœ“ | âœ“ |
+| Profiles, shortcut appearance, local movement filters | ✓ | ✓ |
 | Sorting, quick transfer, reserved-slot filling | Normal game clicks | Server-handled operations |
-| Blocking ground pickups | â€” | âœ“ |
-| Shared chest rules for other players and automation | â€” | âœ“ |
+| Blocking ground pickups | × | ✓ |
+| Shared chest rules for other players and automation | × | ✓ |
 
 **Singleplayer includes the server component automatically, without Fabric API.** For remote play, install the matching MSMR version on client and server. Fabric endpoints need Fabric API's networking module; NeoForge includes networking. Support is detected before custom requests are sent.
 
