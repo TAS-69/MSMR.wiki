@@ -33,7 +33,7 @@ Choose **Allow selected**, then an item, tag, or group. **Use slot item** reserv
 
 Whole-inventory and destination-slot rules must both allow insertion. Taking items out remains possible. Supported shift-click transfers prefer reserved slots and respect caps.
 
-**Player rules persist.** Chests, trapped chests, and barrels save their own [persistent setups](Chest-Filters). Hopper, shulker-box, and dispenser slot rules last for the open menu. Armor/offhand are outside the editable player slots. Arrangement applies to player inventory; hopper automation remains server-controlled.
+**Player rules persist.** Chests, trapped chests, and barrels save their own [persistent setups](Chest-Filters). Hopper, shulker-box, and dispenser slot rules last for the open menu. Armor/offhand are outside the editable player slots. Arrangement applies to player inventory. [Shared automation rules require server support](Multiplayer-and-Automation).
 
 <details>
 <summary><strong>Power users: exact expressions & limits</strong></summary>
@@ -48,7 +48,7 @@ Use **Edit IDs** for comma-separated entries:
 | `@pickaxes` | All matching pickaxes |
 | `@seeds` | All matching seeds |
 
-Up to **64 entries** per rule. Stack-limit input: **0–99**. Invalid partial edits keep the last valid rule. Arbitrary NBT/component predicates are outside 0.9.0.
+Up to **64 entries** per rule. Stack-limit input: **0–99**. Invalid partial edits keep the last valid rule. Arbitrary NBT/component predicates are outside 0.10.0.
 
 Movement controls are client-side guards. Drag-distribution is blocked while movement filters are active; specialized menus may need manual placement.
 

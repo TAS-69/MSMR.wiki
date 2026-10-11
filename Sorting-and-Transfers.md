@@ -50,3 +50,5 @@ Changes save automatically. New profiles start with their first letter or number
 Toggle the entire panel in **Advanced → Profiles → Quick profile panel**. Hiding it keeps profiles, appearances, and rules intact.
 
 Empty the cursor before a transfer or automatic arrangement. Inventory clicks are temporarily locked during a move. If the server changes an expected stack, MSMR stops; inspect any remaining cursor item before continuing. Closing the menu interrupts the operation using normal game behavior.
+
+With compatible server support, these tools use a single server-handled operation against live inventories, with acknowledgements and duplicate-request protection. Shared chest rules also apply to hoppers and other players. [Multiplayer & automation →](Multiplayer-and-Automation)

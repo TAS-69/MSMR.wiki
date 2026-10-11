@@ -20,7 +20,7 @@ Profiles are separate per world/server and player. Up to **64** profiles; names 
 
 ## Five shortcuts. One click.
 
-New profiles automatically join the small quick panel beside your inventory, up to **five** shortcuts. Click a shortcut to switch. Your saved slot positions are restored; missing reserved items leave their slots empty when their contents can be moved safely. If the inventory cannot hold a complete allowed arrangement, items stay in place.
+New profiles automatically join the small quick panel beside your inventory, up to **five** compact **18 × 18** shortcuts. Click a shortcut to switch. Your saved slot positions are restored; missing reserved items leave their slots empty when their contents can be moved safely. If the inventory cannot hold a complete allowed arrangement, items stay in place.
 
 ![Quick profile shortcuts](https://raw.githubusercontent.com/TAS-69/MSMR/main/docs/images/quick-profiles.png)
 

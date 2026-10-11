@@ -11,6 +11,9 @@
 | **Missing profile shortcut** | Five maximum. Check **Quick profile panel** and the profile's **On quick panel** switch in Advanced → Profiles. Extra profiles stay in the saved-profile menu. |
 | **No chest transfer arrows** | Enable the relevant direction in Advanced → Transfers & sorting. Open a supported chest menu. |
 | **Only some items transferred** | Destination filters, stack caps, and space decide what fits. Blocked items and remainders stay at their source. |
+| **Hoppers or other players ignore local rules** | Shared enforcement needs MSMR on the server and compatible networking. Check the chest status line. [Multiplayer & automation →](Multiplayer-and-Automation) |
+| **Cannot edit shared chest rules** | Only the first filter editor and server operators can edit them. Other players can still take items out. |
+| **Server sync timed out** | Check the current inventory, reopen the menu, and confirm matching MSMR versions and the required Fabric networking API. Requests never silently run a second transfer method. |
 | **Chest rules disappeared** | Check the same world/server, dimension, position, and player. [Chest guide →](Chest-Filters) |
 | **Other container rules disappeared** | Hopper, shulker-box, dispenser, and unrecognized storage rules last for the open session. |
 | **Different rules after reconnecting** | Settings are separate per server address, world folder, and player. |
