@@ -23,7 +23,9 @@
 
 Whole-chest rules and individual chest-slot rules are saved automatically. Closing the chest, changing player profiles, reconnecting, or restarting keeps them intact.
 
-**Advanced → Chest rules, tags & groups** adds categories and smart lookup. **Edit individual slots** reserves specific slots and sets stack caps. **Reset chest filters** clears the open chest's whole filter and slot rules.
+**Advanced → Filters & slots → Chest rules, tags & groups** adds categories and smart lookup. **Edit individual slots** reserves specific slots and sets stack caps. **Reset chest filters** clears the open chest's whole filter and slot rules.
+
+The **↑ / ↓ arrows above the chest** transfer all allowed items in either direction while respecting destination filters and caps. [Sorting & transfers →](Sorting-and-Transfers)
 
 Player-inventory rules still apply to player slots. Chest rules apply to chest slots. Saving or switching a named player profile never replaces chest rules.
 

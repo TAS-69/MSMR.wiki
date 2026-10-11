@@ -1,13 +1,13 @@
 # Install & play
 
-**Minecraft 1.21.1 · Java 21 · MSMR 0.8.0**
+**Minecraft 1.21.1 · Java 21 · MSMR 0.9.0**
 
 ## ① Choose your loader
 
 | Loader | Download | Minimum loader version |
 | --- | --- | --- |
-| **Fabric** | [Fabric JAR](https://github.com/TAS-69/MSMR/releases/download/v0.8.0/msmr-fabric-1.21.1-0.8.0.jar) | 0.16.9 |
-| **NeoForge** | [NeoForge JAR](https://github.com/TAS-69/MSMR/releases/download/v0.8.0/msmr-neoforge-1.21.1-0.8.0.jar) | 21.1.80 |
+| **Fabric** | [Fabric JAR](https://github.com/TAS-69/MSMR/releases/download/v0.9.0/msmr-fabric-1.21.1-0.9.0.jar) | 0.16.9 |
+| **NeoForge** | [NeoForge JAR](https://github.com/TAS-69/MSMR/releases/download/v0.9.0/msmr-neoforge-1.21.1-0.9.0.jar) | 21.1.80 |
 
 ## ② Put it in `mods`
 

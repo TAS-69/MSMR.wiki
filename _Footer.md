@@ -1,3 +1,3 @@
-**MSMR 0.8.0 · Latest release · Minecraft 1.21.1 · Fabric & NeoForge**
+**MSMR 0.9.0 · Latest release · Minecraft 1.21.1 · Fabric & NeoForge**
 
-[Source](https://github.com/TAS-69/MSMR) · [Download](https://github.com/TAS-69/MSMR/releases/tag/v0.8.0) · [Report a bug](https://github.com/TAS-69/MSMR/issues/new)
+[Source](https://github.com/TAS-69/MSMR) · [Download](https://github.com/TAS-69/MSMR/releases/tag/v0.9.0) · [Report a bug](https://github.com/TAS-69/MSMR/issues/new)

@@ -11,8 +11,8 @@ Windows: use **`gradlew.bat`**. The first build downloads dependencies.
 Installable outputs:
 
 ```text
-fabric/build/libs/msmr-fabric-1.21.1-0.8.0.jar
-neoforge/build/libs/msmr-neoforge-1.21.1-0.8.0.jar
+fabric/build/libs/msmr-fabric-1.21.1-0.9.0.jar
+neoforge/build/libs/msmr-neoforge-1.21.1-0.9.0.jar
 ```
 
 ## Local runs
@@ -35,18 +35,19 @@ Fabric networking tests: add **`-PwithApi`**. Dedicated servers: `:fabric:runSer
 
 ## Release verification
 
-**37 unit tests** cover rules, profiles, chest addresses, independent storage profiles, settings validation, transfers, protocol bounds, and layout.
+**49 unit tests** cover rules, profiles, chest addresses, independent storage profiles, settings validation, transfer planning, count-conserving sorting, shortcut appearance, protocol bounds, and layout. Sorting tests include component-sensitive stacks and randomized arrangements.
 
 | Environment | Checks passed |
 | --- | ---: |
-| Fabric singleplayer, without Fabric API | 82 |
-| NeoForge singleplayer | 82 |
-| Fabric on an unsupported server | 78 |
-| NeoForge on an unsupported server | 78 |
-| Fabric client/server with MSMR and Fabric API | 88 |
-| NeoForge chest edge cases, Survival and Creative | 23 |
-| Fabric chest edge cases on a vanilla server, without API | 23 |
+| Fabric singleplayer, existing-feature regression suite | 87 |
+| NeoForge singleplayer, existing-feature regression suite | 87 |
+| Fabric singleplayer, sorting and quick transfers | 25 |
+| NeoForge singleplayer, sorting and quick transfers | 25 |
+| Fabric on a vanilla server without Fabric API, sorting and quick transfers | 25 |
+| NeoForge on a vanilla server, sorting and quick transfers | 25 |
 
-Checks cover actual pickups, modes, partial stacks, profiles, slot rules, transfers, preserved components, reconnects, compact layouts, and chest persistence. Chest scenarios include two identically named chests, disk reload, double-chest ordering and splitting, observed removal, barrels, trapped chests, Creative placement, dimension isolation, and player-profile isolation. Unit tests are included in the repository. In-game checks use separate development instances.
+Checks cover actual pickups, modes, partial stacks, profiles, slot rules, transfers, preserved components, reconnects, compact layouts, and chest persistence. Chest scenarios include two identically named chests, disk reload, double-chest ordering and splitting, observed removal, barrels, trapped chests, Creative placement, dimension isolation, and player-profile isolation.
+
+Sorting checks exercise Mining/Combat tool swaps, missing reserved items, full inventories, impossible arrangements, shortcut customization and persistence, the five-shortcut limit, individual visibility, both transfer directions, rejected items, caps, remainders, and Advanced toggles. Saved player data is compared with the client inventory after disconnecting, then rechecked after reconnecting. Chest remainders are also verified after reopening. Unit tests are included in the repository. In-game checks use separate disposable development instances.
 
 Changes to pickups/transfers should verify counts and components in Survival, singleplayer, and multiplayer. Arbitrary mod combinations, public servers, cross-loader networking, and physical screen-reader use are not exhaustively tested.

@@ -7,6 +7,10 @@
 | **Pickup switch says Unavailable** | The remote server needs MSMR and compatible networking. Fabric endpoints need Fabric API. [Server setup →](Installation) |
 | **Items won't move** | Check the rule's **Inventory moves** switch and destination-slot rules in Advanced. |
 | **Profile edits disappeared after switching** | Save the changed setup to its named profile before switching. |
+| **Profile switched but items stayed put** | Enable **Arrange on profile switch** in Advanced → Profiles, empty the cursor, and make enough allowed space for every item. Movement-enabled slot rules guide arrangement. |
+| **Missing profile shortcut** | Five maximum. Check **Quick profile panel** and the profile's **On quick panel** switch in Advanced → Profiles. Extra profiles stay in the saved-profile menu. |
+| **No chest transfer arrows** | Enable the relevant direction in Advanced → Transfers & sorting. Open a supported chest menu. |
+| **Only some items transferred** | Destination filters, stack caps, and space decide what fits. Blocked items and remainders stay at their source. |
 | **Chest rules disappeared** | Check the same world/server, dimension, position, and player. [Chest guide →](Chest-Filters) |
 | **Other container rules disappeared** | Hopper, shulker-box, dispenser, and unrecognized storage rules last for the open session. |
 | **Different rules after reconnecting** | Settings are separate per server address, world folder, and player. |

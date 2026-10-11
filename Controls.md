@@ -5,6 +5,8 @@
 | Inventory | **MSMR tab** | Pickup filters |
 | Open chest/barrel | **MSMR tab** | Its saved chest filters |
 | Inventory | **Sliders tab** | Advanced tools |
+| Beside inventory | **Coloured profile shortcut** | Switch profile; arrange items when enabled |
+| Above chest | **↑ / ↓** | Transfer allowed items to chest / inventory |
 | Pickup screen | **ON / Paused** | Toggle whole-inventory pickups |
 | Item grid | **Click picture** | Add/remove item |
 | Item grid | **Enter in Search** | Toggle first result on the page |

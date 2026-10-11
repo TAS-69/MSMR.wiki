@@ -10,10 +10,11 @@
 
 - [Slots, tags & categories](Advanced-Filters)
 - [Profiles](Profiles)
+- [Sorting & transfers](Sorting-and-Transfers)
 - [Controls](Controls)
 
 **Help**
 
 - [Troubleshooting](Troubleshooting)
 - [Build from source](Development)
-- [Downloads](https://github.com/TAS-69/MSMR/releases/tag/v0.8.0)
+- [Downloads](https://github.com/TAS-69/MSMR/releases/tag/v0.9.0)
