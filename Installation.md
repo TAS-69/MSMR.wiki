@@ -1,13 +1,13 @@
 # Install & play
 
-**Minecraft 1.21.1 · Java 21 · MSMR 0.7.0**
+**Minecraft 1.21.1 · Java 21 · MSMR 0.8.0**
 
 ## ① Choose your loader
 
 | Loader | Download | Minimum loader version |
 | --- | --- | --- |
-| **Fabric** | [Fabric JAR](https://github.com/TAS-69/MSMR/releases/download/v0.7.0/msmr-fabric-1.21.1-0.7.0.jar) | 0.16.9 |
-| **NeoForge** | [NeoForge JAR](https://github.com/TAS-69/MSMR/releases/download/v0.7.0/msmr-neoforge-1.21.1-0.7.0.jar) | 21.1.80 |
+| **Fabric** | [Fabric JAR](https://github.com/TAS-69/MSMR/releases/download/v0.8.0/msmr-fabric-1.21.1-0.8.0.jar) | 0.16.9 |
+| **NeoForge** | [NeoForge JAR](https://github.com/TAS-69/MSMR/releases/download/v0.8.0/msmr-neoforge-1.21.1-0.8.0.jar) | 21.1.80 |
 
 ## ② Put it in `mods`
 
@@ -29,4 +29,4 @@ Click the **MSMR tab on the left**, then **+ Add items**. [Choose your drops →
 
 **Singleplayer does not need Fabric API.** Support is detected automatically; unsupported servers show **Unavailable**.
 
-The first public build targets **1.21.1 only**. Release downloads include SHA-256 checksums.
+The current build targets **1.21.1 only**. Release downloads include SHA-256 checksums.

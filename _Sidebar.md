@@ -4,6 +4,7 @@
 
 - [Install & play](Installation)
 - [Choose your drops](Pickup-Filters)
+- [Chest filters](Chest-Filters)
 
 **More control**
 
@@ -15,4 +16,4 @@
 
 - [Troubleshooting](Troubleshooting)
 - [Build from source](Development)
-- [Downloads](https://github.com/TAS-69/MSMR/releases/tag/v0.7.0)
+- [Downloads](https://github.com/TAS-69/MSMR/releases/tag/v0.8.0)

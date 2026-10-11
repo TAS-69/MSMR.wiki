@@ -7,7 +7,8 @@
 | **Pickup switch says Unavailable** | The remote server needs MSMR and compatible networking. Fabric endpoints need Fabric API. [Server setup →](Installation) |
 | **Items won't move** | Check the rule's **Inventory moves** switch and destination-slot rules in Advanced. |
 | **Profile edits disappeared after switching** | Save the changed setup to its named profile before switching. |
-| **Container rules disappeared** | They last only for the current open-container session. |
+| **Chest rules disappeared** | Check the same world/server, dimension, position, and player. [Chest guide →](Chest-Filters) |
+| **Other container rules disappeared** | Hopper, shulker-box, dispenser, and unrecognized storage rules last for the open session. |
 | **Different rules after reconnecting** | Settings are separate per server address, world folder, and player. |
 
 **Settings file:** `config/msmr-client.json` in your Minecraft instance. Unreadable settings are preserved; check the game log for the reported error.

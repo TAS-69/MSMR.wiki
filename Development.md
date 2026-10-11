@@ -11,8 +11,8 @@ Windows: use **`gradlew.bat`**. The first build downloads dependencies.
 Installable outputs:
 
 ```text
-fabric/build/libs/msmr-fabric-1.21.1-0.7.0.jar
-neoforge/build/libs/msmr-neoforge-1.21.1-0.7.0.jar
+fabric/build/libs/msmr-fabric-1.21.1-0.8.0.jar
+neoforge/build/libs/msmr-neoforge-1.21.1-0.8.0.jar
 ```
 
 ## Local runs
@@ -33,17 +33,20 @@ Fabric networking tests: add **`-PwithApi`**. Dedicated servers: `:fabric:runSer
 | `neoforge` | NeoForge entrypoints, networking, metadata |
 | `buildSrc` | Shared build conventions |
 
-## First-release verification
+## Release verification
 
-**33 unit tests · 254 in-game checks**
+**37 unit tests** cover rules, profiles, chest addresses, independent storage profiles, settings validation, transfers, protocol bounds, and layout.
 
-| Survival environment | Checks passed |
+| Environment | Checks passed |
 | --- | ---: |
-| Fabric singleplayer, without Fabric API | 64 |
-| NeoForge singleplayer | 64 |
-| Fabric on an unsupported server | 60 |
-| Fabric client/server with MSMR and Fabric API | 66 |
+| Fabric singleplayer, without Fabric API | 82 |
+| NeoForge singleplayer | 82 |
+| Fabric on an unsupported server | 78 |
+| NeoForge on an unsupported server | 78 |
+| Fabric client/server with MSMR and Fabric API | 88 |
+| NeoForge chest edge cases, Survival and Creative | 23 |
+| Fabric chest edge cases on a vanilla server, without API | 23 |
 
-Checks covered actual pickups, modes, partial stacks, profiles, slot rules, transfers, preserved components, reconnects, and compact layouts. Unit tests are included in the repository. In-game checks used separate development instances.
+Checks cover actual pickups, modes, partial stacks, profiles, slot rules, transfers, preserved components, reconnects, compact layouts, and chest persistence. Chest scenarios include two identically named chests, disk reload, double-chest ordering and splitting, observed removal, barrels, trapped chests, Creative placement, dimension isolation, and player-profile isolation. Unit tests are included in the repository. In-game checks use separate development instances.
 
 Changes to pickups/transfers should verify counts and components in Survival, singleplayer, and multiplayer. Arbitrary mod combinations, public servers, cross-loader networking, and physical screen-reader use are not exhaustively tested.

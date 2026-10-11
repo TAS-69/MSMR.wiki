@@ -16,4 +16,4 @@
 
 Filter edits save automatically as your current setup. **Click Save to update a named profile.**
 
-Profiles are separate per world/server and player. Up to **64** profiles; names use **1–32** letters, numbers, spaces, underscores, or hyphens. Temporary container rules are excluded.
+Profiles are separate per world/server and player. Up to **64** profiles; names use **1–32** letters, numbers, spaces, underscores, or hyphens. Chest setups are [saved independently](Chest-Filters); other temporary container rules are excluded.

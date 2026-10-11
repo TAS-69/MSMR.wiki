@@ -3,6 +3,7 @@
 | Where | Control | Action |
 | --- | --- | --- |
 | Inventory | **MSMR tab** | Pickup filters |
+| Open chest/barrel | **MSMR tab** | Its saved chest filters |
 | Inventory | **Sliders tab** | Advanced tools |
 | Pickup screen | **ON / Paused** | Toggle whole-inventory pickups |
 | Item grid | **Click picture** | Add/remove item |
