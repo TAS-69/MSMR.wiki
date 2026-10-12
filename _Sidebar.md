@@ -12,10 +12,11 @@
 - [Profiles](Profiles)
 - [Sorting & transfers](Sorting-and-Transfers)
 - [Multiplayer & automation](Multiplayer-and-Automation)
+- [Protection & claims](Protection-and-Claims)
 - [Controls](Controls)
 
 **Help**
 
 - [Troubleshooting](Troubleshooting)
 - [Build from source](Development)
-- [Downloads](https://github.com/TAS-69/MSMR/releases/tag/v0.10.0)
+- [Downloads](https://github.com/TAS-69/MSMR/releases/tag/v0.11.0)

@@ -11,8 +11,8 @@ Windows: use **`gradlew.bat`**. The first build downloads dependencies.
 Installable outputs:
 
 ```text
-fabric/build/libs/msmr-fabric-1.21.1-0.10.0.jar
-neoforge/build/libs/msmr-neoforge-1.21.1-0.10.0.jar
+fabric/build/libs/msmr-fabric-1.21.1-0.11.0.jar
+neoforge/build/libs/msmr-neoforge-1.21.1-0.11.0.jar
 ```
 
 ## Local runs
@@ -35,24 +35,22 @@ Fabric networking tests: add **`-PwithApi`**. Dedicated servers: `:fabric:runSer
 
 ## Release verification
 
-**56 unit tests** cover rules, profiles, chest addresses, storage profiles, settings validation, transfer planning and simulation, count-conserving sorting, shortcut appearance, compressed protocol bounds, shared-state validation, migration markers, and layout. Sorting tests include component-sensitive stacks and randomized arrangements.
+**69 unit tests and 561 in-game assertions pass for 0.11.0.** Both loader builds pass from the clean release checkout. Counts repeat scenarios across environments.
 
-| Environment | Checks passed |
+| Environment | Assertions passed |
 | --- | ---: |
-| Fabric singleplayer, existing-feature regression suite | 87 |
-| NeoForge singleplayer, existing-feature regression suite | 87 |
-| Fabric singleplayer with API, automation and sorting | 53 |
-| NeoForge singleplayer, automation and sorting | 52 |
-| Fabric singleplayer without API, shared storage and automation | 25 |
-| Fabric client/server with API, networking faults and sorting | 41 |
-| NeoForge client/server, networking faults and sorting | 41 |
-| Fabric on a vanilla server without Fabric API, sorting and quick transfers | 25 |
-| NeoForge on a vanilla server, sorting and quick transfers | 25 |
+| [fabric-multiplayer](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/fabric-multiplayer.txt) | 50 |
+| [fabric-native-opac-and-features](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/fabric-native-opac-and-features.txt) | 79 |
+| [fabric-no-api-automation](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/fabric-no-api-automation.txt) | 71 |
+| [fabric-regression-singleplayer](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/fabric-regression-singleplayer.txt) | 87 |
+| [fabric-vanilla-server](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/fabric-vanilla-server.txt) | 27 |
+| [neoforge-multiplayer](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/neoforge-multiplayer.txt) | 50 |
+| [neoforge-native-claims-and-features](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/neoforge-native-claims-and-features.txt) | 83 |
+| [neoforge-regression-singleplayer](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/neoforge-regression-singleplayer.txt) | 87 |
+| [neoforge-vanilla-server](https://github.com/TAS-69/MSMR/blob/main/docs/verification/0.11.0/neoforge-vanilla-server.txt) | 27 |
 
-Checks cover actual pickups, modes, partial stacks, profiles, slot rules, transfers, preserved components, reconnects, compact layouts, and chest persistence. Chest scenarios include two identically named chests, disk reload, double-chest ordering and splitting, observed removal, barrels, trapped chests, Creative placement, dimension isolation, and player-profile isolation.
+Coverage includes actual Survival pickups, modes and caps; profiles and shortcut customization; item lookup; manual movement; Creative placement; chest persistence; hopper and inventory-API insertion; full-inventory arrangement; both transfer directions; reconnects; deliberately lost replies; revoked claim permissions; oversized edits; and pickup blocking after death/respawn on dedicated servers. Authoritative saved inventory data is compared after disconnecting to verify counts and components.
 
-Sorting checks exercise Mining/Combat tool swaps, missing reserved items, full inventories, impossible arrangements, shortcut customization and persistence, the five-shortcut limit, individual visibility, both transfer directions, rejected items, caps, remainders, and Advanced toggles. Saved player data is compared with the client inventory after disconnecting, then rechecked after reconnecting. Chest remainders are also verified after reopening. Unit tests are included in the repository. In-game checks use separate disposable development instances.
+FTB Chunks is live tested on NeoForge; Open Parties and Claims is live tested on both loaders. Bukkit adapters require a compatible hybrid server and have not been live tested. Additional systems can register a protection provider. [Protection & claims →](Protection-and-Claims)
 
-Automation checks use real ticking hoppers, vanilla container-transfer helpers, Fabric transfer transactions and rollback, and NeoForge inventory wrappers and simulation. A separate non-operator server player verifies shared-rule permissions and insertion blocking. Networking checks deliberately drop rule acknowledgements, shared-edit replies, and operation replies; retries preserve counts and request identity. Stale state/session requests, immediate closing, saved block NBT, ownership, reconnects, and replacement chests with stale client cache are exercised.
-
-Changes to pickups/transfers should verify counts and components in Survival, singleplayer, and multiplayer. Arbitrary mod combinations, public servers, cross-loader networking, and physical screen-reader use are not exhaustively tested.
+See the [full audit report](https://github.com/TAS-69/MSMR/blob/main/docs/AUDIT-0.11.0.md) for fixes, evidence and compatibility limits. Public unit tests are included; in-game checks run in isolated disposable development instances. Versions beyond Minecraft 1.21.1, cross-loader networking and arbitrary mod/plugin combinations are not exhaustively tested.
